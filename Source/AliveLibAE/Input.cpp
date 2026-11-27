@@ -1197,7 +1197,7 @@ void Input_InitJoyStick_460080()
 
         if (SDL_IsGamepad(id))
         {
-            pSDLController = SDL_OpenGamepad(i); // TODO: SDL_GameControllerClose is never called on this
+            pSDLController = SDL_OpenGamepad(id); // TODO: SDL_GameControllerClose is never called on this
             if (pSDLController)
             {
                 LOG_INFO("Controller name is %s", SDL_GetGamepadName(pSDLController));
